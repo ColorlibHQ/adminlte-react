@@ -472,7 +472,7 @@ Need advanced features, more pages, and dedicated support? Explore Colorlib's co
 
 ## License
 
-MIT © [Colorlib](https://colorlib.com)
+MIT © [Colorlib](https://colorlib.com). See [LICENSE](LICENSE).
 
 Charts are drawn with [Chart.js](https://www.chartjs.org/) (MIT licence), an optional peer dependency you install yourself — every chart-related dependency of this package is MIT-licensed.
 
